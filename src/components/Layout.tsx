@@ -3,11 +3,12 @@ import { NavLink, Outlet, useLocation } from 'react-router-dom'
 const currentYear = new Date().getFullYear()
 
 export default function Layout() {
-  const isLoginPage = useLocation().pathname === '/'
+  const pathname = useLocation().pathname
+  const isAccountPage = pathname === '/' || pathname === '/register'
 
   return (
-    <div className={isLoginPage ? 'app-shell app-shell-login' : 'app-shell'}>
-      {!isLoginPage && (
+    <div className={isAccountPage ? 'app-shell app-shell-account' : 'app-shell'}>
+      {!isAccountPage && (
         <header className="site-header">
           <NavLink className="brand" to="/home" aria-label="Northstar home">
             <span className="brand-mark" aria-hidden="true">R</span>
@@ -26,7 +27,7 @@ export default function Layout() {
         <Outlet />
       </main>
 
-      {!isLoginPage && (
+      {!isAccountPage && (
         <footer className="site-footer">
           <span>© {currentYear} Northstar Studio</span>
           <span>Thoughtful design, made for what’s next.</span>

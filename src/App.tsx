@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import NotFound from './pages/NotFound'
 import AccountPlaceholder from './pages/Account/AccountPlaceholder'
 import Login from './pages/Account/Login/Login'
+import Register from './pages/Account/Registar/Register'
 import './App.css'
 
 const router = createBrowserRouter([
@@ -16,15 +17,7 @@ const router = createBrowserRouter([
       { index: true, element: <Login /> },
       { path: 'about', element: <About /> },
       { path: 'home', element: <Home /> },
-      {
-        path: 'register',
-        element: (
-          <AccountPlaceholder
-            title="Create your account"
-            message="Account registration is not available yet."
-          />
-        ),
-      },
+      { path: 'register', element: <Register /> },
       {
         path: 'forgot-password',
         element: (

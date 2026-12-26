@@ -1,0 +1,16 @@
+.register-page {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-y: auto;
+}
+
+.register-form-panel {
+  padding: 28px 0;
+}
+
+.register-validation-error {
+  margin: -4px 0 0;
+  color: #ffe0dc;
+  font-size: 12px;
+}
